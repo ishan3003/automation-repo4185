@@ -1,12 +1,11 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: idp_11078_github_symlink_test
-  title: IDP-11078 GitHub Symlink Test Site
-  description: Real-symlink fixtures for IDP-11078 QA validation
+  name: idp-automation-github-repo
+  description: Pipeline for Github
   annotations:
-    backstage.io/techdocs-ref: url:https://github.com/ishan3003/automation-repo4185/tree/idp-11078-symlink-tests
+    backstage.io/techdocs-ref: dir:.
 spec:
-  type: documentation
+  type: service
+  owner: user:account/idp-automation@harnessioprivate.testinator.com
   lifecycle: experimental
-  owner: group:account/_account_all_users
