@@ -1,10 +1,13 @@
+---
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: idp11078symlink
   description: Real-symlink fixtures for IDP-11078 QA validation
   annotations:
+    github.com/project-slug: ishan3003/automation-repo4185
     backstage.io/techdocs-ref: url:https://github.com/ishan3003/automation-repo4185/tree/main
+    backstage.io/source-location: url:https://github.com/ishan3003/automation-repo4185
 spec:
   type: service
   lifecycle: experimental
